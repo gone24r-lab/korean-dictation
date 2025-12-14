@@ -1,0 +1,4042 @@
+{
+  "Day 1": [
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    }
+  ],
+  "Day 2": [
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    }
+  ],
+  "Day 3": [
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    }
+  ],
+  "Day 4": [
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    }
+  ],
+  "Day 5": [
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    }
+  ],
+  "Day 6": [
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    }
+  ],
+  "Day 7": [
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    }
+  ],
+  "Day 8": [
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    }
+  ],
+  "Day 9": [
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    }
+  ],
+  "Day 10": [
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    }
+  ],
+  "Day 11": [
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    }
+  ],
+  "Day 12": [
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    }
+  ],
+  "Day 13": [
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    }
+  ],
+  "Day 14": [
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    }
+  ],
+  "Day 15": [
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    }
+  ],
+  "Day 16": [
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    }
+  ],
+  "Day 17": [
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    }
+  ],
+  "Day 18": [
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    },
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    }
+  ],
+  "Day 19": [
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    },
+    {
+      "word": "길",
+      "meaning": ""
+    },
+    {
+      "word": "문",
+      "meaning": ""
+    },
+    {
+      "word": "방",
+      "meaning": ""
+    },
+    {
+      "word": "전화",
+      "meaning": ""
+    },
+    {
+      "word": "번호",
+      "meaning": ""
+    },
+    {
+      "word": "날씨",
+      "meaning": ""
+    },
+    {
+      "word": "비",
+      "meaning": ""
+    },
+    {
+      "word": "눈",
+      "meaning": ""
+    },
+    {
+      "word": "바람",
+      "meaning": ""
+    },
+    {
+      "word": "덥다",
+      "meaning": ""
+    }
+  ],
+  "Day 20": [
+    {
+      "word": "춥다",
+      "meaning": ""
+    },
+    {
+      "word": "아침",
+      "meaning": ""
+    },
+    {
+      "word": "점심",
+      "meaning": ""
+    },
+    {
+      "word": "저녁",
+      "meaning": ""
+    },
+    {
+      "word": "주말",
+      "meaning": ""
+    },
+    {
+      "word": "평일",
+      "meaning": ""
+    },
+    {
+      "word": "요일",
+      "meaning": ""
+    },
+    {
+      "word": "년",
+      "meaning": ""
+    },
+    {
+      "word": "월",
+      "meaning": ""
+    },
+    {
+      "word": "일",
+      "meaning": ""
+    },
+    {
+      "word": "학교",
+      "meaning": ""
+    },
+    {
+      "word": "학생",
+      "meaning": ""
+    },
+    {
+      "word": "선생님",
+      "meaning": ""
+    },
+    {
+      "word": "사람",
+      "meaning": ""
+    },
+    {
+      "word": "시간",
+      "meaning": ""
+    },
+    {
+      "word": "오늘",
+      "meaning": ""
+    },
+    {
+      "word": "내일",
+      "meaning": ""
+    },
+    {
+      "word": "어제",
+      "meaning": ""
+    },
+    {
+      "word": "지금",
+      "meaning": ""
+    },
+    {
+      "word": "집",
+      "meaning": ""
+    },
+    {
+      "word": "회사",
+      "meaning": ""
+    },
+    {
+      "word": "친구",
+      "meaning": ""
+    },
+    {
+      "word": "이름",
+      "meaning": ""
+    },
+    {
+      "word": "나라",
+      "meaning": ""
+    },
+    {
+      "word": "한국",
+      "meaning": ""
+    },
+    {
+      "word": "먹다",
+      "meaning": ""
+    },
+    {
+      "word": "마시다",
+      "meaning": ""
+    },
+    {
+      "word": "가다",
+      "meaning": ""
+    },
+    {
+      "word": "오다",
+      "meaning": ""
+    },
+    {
+      "word": "보다",
+      "meaning": ""
+    },
+    {
+      "word": "하다",
+      "meaning": ""
+    },
+    {
+      "word": "있다",
+      "meaning": ""
+    },
+    {
+      "word": "없다",
+      "meaning": ""
+    },
+    {
+      "word": "좋다",
+      "meaning": ""
+    },
+    {
+      "word": "많다",
+      "meaning": ""
+    },
+    {
+      "word": "작다",
+      "meaning": ""
+    },
+    {
+      "word": "크다",
+      "meaning": ""
+    },
+    {
+      "word": "비싸다",
+      "meaning": ""
+    },
+    {
+      "word": "싸다",
+      "meaning": ""
+    },
+    {
+      "word": "공부",
+      "meaning": ""
+    },
+    {
+      "word": "시험",
+      "meaning": ""
+    },
+    {
+      "word": "수업",
+      "meaning": ""
+    },
+    {
+      "word": "책",
+      "meaning": ""
+    },
+    {
+      "word": "돈",
+      "meaning": ""
+    },
+    {
+      "word": "가격",
+      "meaning": ""
+    },
+    {
+      "word": "음식",
+      "meaning": ""
+    },
+    {
+      "word": "물",
+      "meaning": ""
+    },
+    {
+      "word": "커피",
+      "meaning": ""
+    },
+    {
+      "word": "버스",
+      "meaning": ""
+    },
+    {
+      "word": "지하철",
+      "meaning": ""
+    }
+  ]
+}

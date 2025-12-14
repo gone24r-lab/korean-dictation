@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>韩文听写完整版（最终成品）</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:system-ui;background:#f5f7fa;padding:16px}
+.card{max-width:420px;margin:auto;background:#fff;border-radius:16px;padding:20px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+h1{text-align:center;font-size:18px}
+select,button,input{width:100%;padding:12px;margin-top:10px;border-radius:10px;font-size:15px}
+button{border:none;cursor:pointer}
+.play{background:#4f46e5;color:#fff}
+.check{background:#10b981;color:#fff}
+.next{background:#64748b;color:#fff}
+.mode{background:#f59e0b;color:#fff}
+.result{text-align:center;margin-top:12px}
+.correct{color:#059669}
+.wrong{color:#dc2626}
+.stats{text-align:center;font-size:14px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>🔊 韩文听写（最终完整版）</h1>
+<select id="daySelect"></select>
+<button class="mode" onclick="toggleRandom()">随机 / 顺序 切换</button>
+<button class="play" onclick="playAudio()">播放发音</button>
+<input id="userInput" placeholder="请输入你听到的韩文">
+<button class="check" onclick="checkAnswer()">检查答案</button>
+<button class="next" onclick="nextWord()">下一个</button>
+<div id="result" class="result"></div>
+<div id="stats" class="stats"></div>
+</div>
+
+<script>
+let vocab={},currentDay="",list=[],index=0,audio=null;
+let correct=0, total=0, randomMode=false;
+
+fetch("vocab.json").then(r=>r.json()).then(data=>{
+  vocab=data;
+  const sel=daySelect;
+  Object.keys(vocab).forEach(d=>{
+    const o=document.createElement("option");o.value=d;o.textContent=d;sel.appendChild(o);
+  });
+  currentDay=sel.value;
+  loadDay();
+});
+
+function loadDay(){
+  list=[...vocab[currentDay]];
+  index=0;correct=0;total=0;
+  loadAudio();
+  updateStats();
+}
+
+daySelect.onchange=()=>{currentDay=daySelect.value;loadDay();}
+
+function toggleRandom(){
+  randomMode=!randomMode;
+}
+
+function loadAudio(){
+  audio=new Audio("audio/"+list[index].word+".mp3");
+}
+
+function playAudio(){audio.currentTime=0;audio.play();}
+
+function checkAnswer(){
+  total++;
+  if(userInput.value.trim()===list[index].word){
+    correct++;result.textContent="✅ 正确";result.className="result correct";
+  }else{
+    result.textContent="❌ 正确答案："+list[index].word;result.className="result wrong";
+  }
+  updateStats();
+}
+
+function nextWord(){
+  if(randomMode){
+    index=Math.floor(Math.random()*list.length);
+  }else{
+    index=(index+1)%list.length;
+  }
+  userInput.value="";result.textContent="";
+  loadAudio();
+}
+
+function updateStats(){
+  stats.textContent=`正确率：${total?Math.round(correct/total*100):0}%（${correct}/${total}）`;
+}
+</script>
+</body>
+</html>
