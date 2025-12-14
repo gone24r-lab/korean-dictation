@@ -1,0 +1,8 @@
+korean-dictation
+│─ index.html   ← 我给你的完整代码
+│
+└─ audio
+   │─ 학교.mp3
+   │─ 학생.mp3
+   │─ 시간.mp3
+   │─ 시험.mp3
